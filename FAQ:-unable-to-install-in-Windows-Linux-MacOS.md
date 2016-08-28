@@ -1,0 +1,1 @@
+One of our dependencies, `atom/node-ctags`, depends `node-gyp` to build a native Node.js addon. To make that work, you need a python interpreter and a C++ builder. Refer to [nodejs/node-gyp](https://github.com/nodejs/node-gyp#installation) for a full guide.
