@@ -1,5 +1,5 @@
 Thanks for using `atom-symbols-view-plus`!
 
-# Usages
+## Usages
 
-# FAQs
+## FAQs
