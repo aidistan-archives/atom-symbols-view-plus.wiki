@@ -1,8 +1,7 @@
-If exists, the *.ctags* file at the root of your project will be expected to contain a set of default options. Each line of the file is read as one command line parameter. See [CTAGS Manual](http://ctags.sourceforge.net/ctags.html#FILES) for more info.
+There are three possible option files that CTAGS will read from, namely, from low priority to high priority:
 
-**Note**: There are three option files that CTAGS read from, namely, from low priority to high priority:
 - *$PROJECT_ROOT/.ctags* (if exists)
 - *$PACKAGE_ROOT/lib/ctags-config* (fork from `symbols-view`)
-- *$PACKAGE_ROOT/lib/plus/ctags-config* (additional options)
+- *$SOMETHING_ELSE* (given by package config `extraCommandArguments`)
 
-Thus, you could not use *.ctags* to override any options provided by the latter two.
+That's the reason why we could use *.ctags* to add new languages/patterns but have to use `extraCommandArguments` to override existing ones.
