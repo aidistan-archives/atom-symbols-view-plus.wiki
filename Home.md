@@ -1,1 +1,5 @@
-Welcome to the atom-symbols-view-plus wiki!
+Thanks for using `atom-symbols-view-plus`!
+
+# Usages
+
+# FAQs
