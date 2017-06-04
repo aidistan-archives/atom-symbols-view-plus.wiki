@@ -10,3 +10,4 @@ Thanks for using `atom-symbols-view-plus`!
 
 - [Unable to install on Windows, Linux or MacOS](https://github.com/aidistan/atom-symbols-view-plus/wiki/FAQ:-unable-to-install-on-Windows,-Linux-or-MacOS)
 - [In what order do CTAGS option files apply?](https://github.com/aidistan/atom-symbols-view-plus/wiki/FAQ:-in-what-order-do-CTAGS-option-files-apply)
+- [Why no project symbol generation on Windows?](https://github.com/aidistan/atom-symbols-view-plus/wiki/FAQ:-why-no-project-symbol-generation-on-Windows)
